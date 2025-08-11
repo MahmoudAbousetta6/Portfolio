@@ -1,0 +1,302 @@
+{
+  "hero": {
+    "title": "A Game & XR Developer",
+    "name": "Mahmoud Abousetta",
+    "description": "Crafting immersive and interactive digital experiences. I specialize in building cutting-edge games and XR applications from concept to launch.",
+    "imageUrl": "/images/eea4610f-184a-4b04-b42b-af092a93049f.jpg",
+    "imageHint": "developer portrait"
+  },
+  "bio": {
+    "description": "I am a passionate and results-driven developer with a deep-seated love for creating immersive and interactive digital experiences. My journey into the world of XR and game development began with a fascination for how technology can reshape our perception of reality. Over the years, I've honed my skills in Unity, Unreal Engine, and various AR/VR technologies, always striving to push the boundaries of what's possible. From conceptualizing new game mechanics to optimizing performance for a seamless user experience, I thrive on the challenges that come with building the virtual worlds of tomorrow."
+  },
+  "footer": {
+    "copyright": "Abousetta. All rights reserved.",
+    "githubUrl": "https://github.com/MahmoudAbousetta6",
+    "linkedinUrl": "#",
+    "instagramUrl": "",
+    "tiktokUrl": "#",
+    "facebookUrl": "#",
+    "secondaryText": "",
+    "youtubeUrl": "",
+    "twitterUrl": "",
+    "behanceUrl": "",
+    "dribbbleUrl": ""
+  },
+  "projects": [
+    {
+      "title": "Cosmic Odyssey VR",
+      "subtitle": "An immersive VR space exploration game",
+      "description": "An immersive VR space exploration game where players pilot a starship through breathtaking nebulae and discover alien worlds. Built with Unity.",
+      "imageUrl": "/uploads/images/74e6e7e382d0ff5d7773ca9a87e6f6f8817a68a6.jpeg",
+      "imageHint": "virtual reality space",
+      "images": [
+        "/uploads/images/74e6e7e382d0ff5d7773ca9a87e6f6f8817a68a6.jpeg",
+        "/images/8a97f32d-f725-4a20-9fe3-975c5d539baf.jpg",
+        "/images/9c13c788-aad3-43a7-ad9a-9844055611ed.jpg"
+      ],
+      "videoUrls": [
+        "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+      ],
+      "githubUrl": "#",
+      "demoUrl": "#",
+      "playStoreUrl": "#",
+      "appleStoreUrl": "#",
+      "category": "VR",
+      "techStacks": ["Unity", "C#", "VR SDK", "Oculus SDK", "SteamVR"],
+      "visible": true
+    },
+    {
+      "title": "AR Furniture Placer",
+      "subtitle": "A mobile AR application for furniture visualization",
+      "description": "A mobile AR application that allows users to visualize furniture in their own home before buying. Features realistic lighting and scaling.",
+      "imageUrl": "/images/8a97f32d-f725-4a20-9fe3-975c5d539baf.jpg",
+      "imageHint": "augmented reality interior",
+      "images": [
+        "/images/8a97f32d-f725-4a20-9fe3-975c5d539baf.jpg",
+        "/images/eea4610f-184a-4b04-b42b-af092a93049f.jpg"
+      ],
+      "videoUrls": [],
+      "githubUrl": "#",
+      "demoUrl": "#",
+      "playStoreUrl": "#",
+      "appleStoreUrl": "#",
+      "category": "AR",
+      "techStacks": ["Unity", "ARKit", "ARCore", "C#", "iOS", "Android"],
+      "visible": true
+    },
+    {
+      "title": "Pixel Prowler",
+      "subtitle": "A fast-paced 2D platformer with retro pixel art",
+      "description": "A fast-paced 2D platformer with a retro pixel art style. Guide the hero through challenging levels filled with enemies and secrets.",
+      "imageUrl": "/images/9c13c788-aad3-43a7-ad9a-9844055611ed.jpg",
+      "imageHint": "pixel art game",
+      "images": [],
+      "videoUrls": [],
+      "githubUrl": "#",
+      "demoUrl": "#",
+      "playStoreUrl": "#",
+      "appleStoreUrl": "#",
+      "category": "Game",
+      "techStacks": ["Unity", "C#", "Pixel Art", "2D Animation", "Game Design"],
+      "visible": true
+    },
+    {
+      "title": "Mixed Reality Training Sim",
+      "subtitle": "Industrial training simulation using mixed reality",
+      "description": "A simulation for industrial training using mixed reality headsets. It overlays digital instructions onto real-world machinery for hands-on learning.",
+      "imageUrl": "/images/eea4610f-184a-4b04-b42b-af092a93049f.jpg",
+      "imageHint": "mixed reality training",
+      "images": [],
+      "videoUrls": [],
+      "githubUrl": "#",
+      "demoUrl": "#",
+      "playStoreUrl": "#",
+      "appleStoreUrl": "#",
+      "category": "Mixed Reality",
+      "techStacks": ["Unity", "HoloLens SDK", "C#", "Mixed Reality", "Industrial IoT"],
+      "visible": true
+    },
+    {
+      "title": "Project Chimera",
+      "subtitle": "AI-driven storytelling in a persistent virtual world",
+      "description": "A groundbreaking experiment in generative AI-driven storytelling within a persistent virtual world. Players collaborate with an AI Dungeon Master to shape the narrative.",
+      "imageUrl": "/uploads/images/74e6e7e382d0ff5d7773ca9a87e6f6f8817a68a6.jpeg",
+      "imageHint": "ai generative art",
+      "images": [],
+      "videoUrls": [],
+      "githubUrl": "#",
+      "demoUrl": "#",
+      "playStoreUrl": "#",
+      "appleStoreUrl": "#",
+      "category": "AI",
+      "techStacks": ["Unity", "OpenAI API", "C#", "AI/ML", "Natural Language Processing"],
+      "visible": true
+    },
+    {
+      "title": "Data Orb",
+      "subtitle": "VR data visualization tool for complex datasets",
+      "description": "A VR data visualization tool that transforms complex datasets into interactive 3D structures, allowing for intuitive analysis and exploration.",
+      "imageUrl": "/images/8a97f32d-f725-4a20-9fe3-975c5d539baf.jpg",
+      "imageHint": "data visualization vr",
+      "images": [],
+      "videoUrls": [],
+      "githubUrl": "#",
+      "demoUrl": "#",
+      "playStoreUrl": "#",
+      "appleStoreUrl": "#",
+      "category": "VR",
+      "techStacks": ["Unity", "C#", "VR SDK", "Data Visualization", "3D Graphics"],
+      "visible": true
+    }
+  ],
+  "education": [
+    {
+      "institution": "Loughborough university",
+      "degree": "B.S. in Computer Science",
+      "period": "2013 - 2016",
+      "description": "",
+      "visible": true
+    },
+    {
+      "institution": "The British University In Egypt",
+      "degree": "B.S. in Computer and Information Sciences",
+      "period": "2012 - 2016",
+      "description": "",
+      "visible": true
+    }
+  ],
+  "awards": [
+    {
+      "title": "Innovation Fund Investment In Skills and Connectivity",
+      "issuer": "UNICEF · Jul 2020",
+      "period": "Jul 2020",
+      "description": "",
+      "visible": true
+    },
+    {
+      "title": "First Place at African App Launchpad Cup",
+      "issuer": "Rise up / ITEDA · Dec 2019Issued",
+      "period": "Dec 2019",
+      "description": "",
+      "visible": true
+    },
+    {
+      "title": "Third Place at Vodafone Innovation Hackathon",
+      "issuer": "Vodafone · Sep 2019Issued",
+      "period": "Sep 2019",
+      "description": "",
+      "visible": true
+    }
+  ],
+  "events": [
+    {
+      "name": "XR Connect 2024",
+      "topic": "The Future of Storytelling in Virtual Reality",
+      "date": "June 2024",
+      "hostedBy": "XR Association",
+      "visible": true
+    },
+    {
+      "name": "Game Dev Summit",
+      "topic": "Optimizing Performance for Cross-Platform AR",
+      "date": "October 2023",
+      "hostedBy": "Game Developers Conference",
+      "visible": true
+    },
+    {
+      "name": "Future Tech Conference",
+      "topic": "Panel: Bridging the Gap Between Physical and Digital Worlds",
+      "date": "March 2023",
+      "hostedBy": "Tech Innovation Forum",
+      "visible": true
+    }
+  ],
+  "techSkills": [
+    {
+      "name": "Unity",
+      "visible": true
+    },
+    {
+      "name": "Unreal Engine"
+    },
+    {
+      "name": "C# & C++"
+    },
+    {
+      "name": "VR/AR SDKs"
+    },
+    {
+      "name": "Blender"
+    },
+    {
+      "name": "PlayCanvas"
+    },
+    {
+      "name": "Firebase"
+    }
+  ],
+  "visibility": {
+    "bio": true,
+    "education": true,
+    "projects": true,
+    "techStack": true,
+    "awards": true,
+    "events": true,
+    "contact": true
+  },
+  "sectionNames": {
+    "bio": "Bio",
+    "education": "Education",
+    "projects": "Projects",
+    "techStack": "Tech Stack",
+    "awards": "Awards",
+    "events": "Events",
+    "contact": "Contact"
+  },
+  "sectionSubtitles": {
+    "bio": "My academic background has provided me with a strong foundation in computer science and specialized knowledge in virtual and augmented reality.",
+    "education": "My academic background has provided me with a strong foundation in computer science and specialized knowledge in virtual and augmented reality.",
+    "projects": "A selection of my work in game development and extended reality. Each project represents a unique challenge and a passion for creating engaging experiences.",
+    "techStack": "The tools and technologies I use to bring immersive experiences to life.",
+    "awards": "Proud of the recognition received for my dedication to creating standout digital experiences.",
+    "events": "Sharing insights and passion for technology with the community at various industry events.",
+    "contact": "Ready to collaborate on your next project? Let's discuss how we can bring your vision to life."
+  },
+  "headerButtons": {
+    "siteTitle": "XR Portfolio",
+    "resumeButton": "Resume",
+    "resumeButtonMobile": "Download Resume",
+    "dashboardButton": "Dashboard"
+  },
+  "siteSettings": {
+    "pageTitle": "Mahmoud Abousetta - XR Portfolio",
+    "faviconUrl": "",
+    "headerLogoUrl": "",
+    "defaultTheme": "system",
+    "resumeUrl": ""
+  },
+  "sectionTitles": {
+    "bio": "About",
+    "education": "Education",
+    "projects": "Projects",
+    "techStack": "Tech Stack",
+    "awards": "Awards",
+    "events": "Public Speaking",
+    "contact": "Contact",
+    "contactSubtitle": "Have a project in mind or just want to say hello? I'd love to hear from you.",
+    "contactNameLabel": "Name",
+    "contactEmailLabel": "Email",
+    "contactMessageLabel": "Message",
+    "contactNamePlaceholder": "Your Name",
+    "contactEmailPlaceholder": "your.email@example.com",
+    "contactMessagePlaceholder": "Tell me about your project or idea.",
+    "contactPhoneLabel": "Phone Number",
+    "contactPhonePlaceholder": "Your phone number",
+    "contactPhoneCodePlaceholder": "Code"
+  },
+  "contactFormRequired": {
+    "name": true,
+    "email": true,
+    "phone": false,
+    "message": true
+  },
+  "emailSettings": {
+    "autoReplySubject": "Thanks for reaching out! We received your message",
+    "autoReplyIntro": "Hi {name},\n\nThanks for contacting me. I received your message and will get back to you soon.",
+    "includeOriginalMessage": true,
+    "autoReplySignature": "Best regards,\nMahmoud",
+    "autoReplyEnabled": true,
+    "toEmail": "",
+    "cc": "",
+    "bcc": "",
+    "fromName": "",
+    "successMessage": "Thank you! Your message has been sent successfully."
+  },
+  "themeColors": {
+    "lightPrimaryHex": "#6D28D9",
+    "lightAccentHex": "#0EA5E9",
+    "darkPrimaryHex": "#6D28D9",
+    "darkAccentHex": "#22D3EE"
+  }
+}

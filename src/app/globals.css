@@ -1,0 +1,281 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 3.5rem; /* 56px to account for fixed header */
+  /* Keep theme color transitions lightweight and scoped */
+  transition: background-color 0.2s ease, color 0.2s ease;
+  /* Prevent scroll anchoring from adjusting scroll position when portals mount */
+  overflow-anchor: none;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Prevent layout shift when scrollbars appear/disappear */
+  scrollbar-gutter: stable both-edges;
+  /* Keep vertical scrollbar space reserved to avoid content width jumps */
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+/* Temporarily disable smooth scroll while menus are open to avoid scroll position nudges */
+html.no-smooth-scroll {
+  scroll-behavior: auto;
+}
+
+/* Also disable anchoring for main content container */
+main {
+  overflow-anchor: none;
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 263.4 70% 50.4%;
+    --primary-foreground: 210 20% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 5.9% 10%;
+    --accent-foreground: 240 4.8% 95.9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 263.4 70% 50.4%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+  
+  .dark {
+    --background: 224 71.4% 4.1%;
+    --foreground: 210 20% 98%;
+    --card: 224 71.4% 4.1%;
+    --card-foreground: 210 20% 98%;
+    --popover: 224 71.4% 4.1%;
+    --popover-foreground: 210 20% 98%;
+    --primary: 263.4 70% 50.4%;
+    --primary-foreground: 210 20% 98%;
+    --secondary: 215 27.9% 16.9%;
+    --secondary-foreground: 210 20% 98%;
+    --muted: 215 27.9% 16.9%;
+    --muted-foreground: 215 25% 65.1%;
+    --accent: 192.4 95.3% 82.5%;
+    --accent-foreground: 224 71.4% 4.1%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 215 27.9% 16.9%;
+    --input: 215 27.9% 16.9%;
+    --ring: 263.4 70% 50.4%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Removed global overrides for Radix popper wrapper to avoid layout side-effects */
+
+/* Removed global transitions to avoid site-wide repaints during menu open */
+
+/* Navigation indicator animations */
+@keyframes slideInFromLeft {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-in.slide-in-from-left-1 {
+  animation: slideInFromLeft 0.2s ease-out;
+}
+
+/* Drag and Drop Smooth Transitions */
+[data-sortable-id] {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.2s ease;
+  position: relative;
+}
+
+[data-sortable-id]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Dragging state */
+[data-sortable-id].dragging {
+  transform: rotate(2deg) scale(1.02) !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+  z-index: 1000 !important;
+  opacity: 0.9;
+  cursor: grabbing !important;
+}
+
+/* Swap target state */
+[data-sortable-id].swap-target {
+  transform: scale(1.05) !important;
+  box-shadow: 0 12px 30px rgba(59, 130, 246, 0.25) !important;
+  border-color: hsl(var(--primary) / 0.5) !important;
+  background-color: hsl(var(--primary) / 0.05) !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Swapping animation for the container */
+[data-sortable-container].swapping {
+  animation: swapPulse 0.4s ease-out;
+}
+
+@keyframes swapPulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Individual card movement animation */
+[data-sortable-id].moving-to-new-position {
+  animation: moveToNewPosition 0.4s ease-out;
+  transition: transform 0.4s ease, opacity 0.3s ease;
+}
+
+@keyframes moveToNewPosition {
+  0% {
+    transform: scale(1.05);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.02);
+    opacity: 0.95;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Enhanced swap target animation */
+[data-sortable-id].swap-target {
+  transform: scale(1.05) !important;
+  box-shadow: 0 12px 30px rgba(59, 130, 246, 0.25) !important;
+  border-color: hsl(var(--primary) / 0.5) !important;
+  background-color: hsl(var(--primary) / 0.05) !important;
+  transition: all 0.2s ease !important;
+  animation: swapTargetGlow 0.3s ease-out;
+}
+
+@keyframes swapTargetGlow {
+  0% {
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.1);
+  }
+  50% {
+    box-shadow: 0 12px 30px rgba(59, 130, 246, 0.3);
+  }
+  100% {
+    box-shadow: 0 12px 30px rgba(59, 130, 246, 0.25);
+  }
+}
+
+/* Smooth entrance animation for new items */
+@keyframes slideInFromTop {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+[data-sortable-id] {
+  animation: slideInFromTop 0.3s ease-out;
+}
+
+/* Enhanced hover effects */
+[data-sortable-id]:hover .grip-handle {
+  opacity: 1;
+  transform: scale(1.1);
+  background-color: hsl(var(--background));
+  border-color: hsl(var(--border));
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.grip-handle {
+  opacity: 0.6;
+  transition: all 0.2s ease;
+  user-select: none;
+  touch-action: none;
+}
+
+.grip-handle:hover {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+.grip-handle:active {
+  transform: scale(0.95);
+  cursor: grabbing;
+}
+
+/* Focus states for accessibility */
+[data-sortable-id]:focus-within {
+  outline: 2px solid hsl(var(--primary) / 0.5);
+  outline-offset: 2px;
+}
+
+/* Loading state for smooth transitions */
+[data-sortable-container] {
+  transition: all 0.3s ease;
+}
+
+[data-sortable-id].bg-primary\/10 {
+  background-color: hsl(var(--primary) / 0.1);
+  border-color: hsl(var(--primary) / 0.3);
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
